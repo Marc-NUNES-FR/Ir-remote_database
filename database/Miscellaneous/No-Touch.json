@@ -1,0 +1,1 @@
+{"device_type":"Miscellaneous","brand":"No-Touch","remote_count":1,"code_count":1,"remotes":{"No-Touch_Thermometer":{"file":"Miscellaneous/No-Touch/No-Touch_Thermometer.ir","code_count":1,"codes":[{"name":"Take_Temp","type":"raw","frequency":38000,"duty_cycle":0.33,"data":[182,50235,180]}]}}}

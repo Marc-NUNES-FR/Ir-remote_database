@@ -1,0 +1,1 @@
+{"device_type":"VCR","brand":"Unknown","remote_count":1,"code_count":2,"remotes":{"Unknown1":{"file":"VCR/Unknown/Unknown1.ir","code_count":2,"codes":[{"name":"POWER","type":"parsed","protocol":"NEC","address":"7F000000","command":"00000000"},{"name":"MUTE","type":"parsed","protocol":"NEC","address":"7F000000","command":"14000000"}]}}}
