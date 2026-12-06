@@ -7,8 +7,14 @@ Base de données IR (infrarouge) assemblée à partir de sources publiques, dest
 
 | Source | Licence | Redistribution |
 |---|---|---|
-| [Lucaslhm/Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB) | **CC0-1.0** (domaine public) | Libre |
+| [Lucaslhm/Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB) | **CC0-1.0** (commits ≥ [`2319685`](https://github.com/Lucaslhm/Flipper-IRDB/commit/2319685f2cbf0cd3f809609622cade14d24fb819) uniquement) | Libre |
 | [probonopd/irdb](https://github.com/probonopd/irdb) | Licence permission spéciale ([LICENSE.md](https://github.com/probonopd/irdb/blob/master/LICENSE.md)) | Autorisée sous conditions (voir ci-dessous) |
+
+> Le dossier `_Converted_` de Flipper-IRDB (conversions depuis d'autres formats, dont
+> irdb — voir la déclaration dans
+> [probonopd/irdb#265](https://github.com/probonopd/irdb/issues/265)) est **exclu** de
+> l'assemblage : les données irdb sont incluses directement depuis le dépôt upstream,
+> sous les termes de la licence irdb.
 
 > **Notice obligatoire (licence irdb)** — Ce dépôt contient des données dérivées d'irdb :
 > `Contains/accesses irdb by Simon Peter and contributors, used under permission.
