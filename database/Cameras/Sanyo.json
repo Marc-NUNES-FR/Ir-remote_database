@@ -1,0 +1,1 @@
+{"device_type":"Cameras","brand":"Sanyo","remote_count":1,"code_count":1,"remotes":{"Sanyo_config01":{"file":"Cameras/Sanyo/Sanyo_config01.ir","code_count":1,"codes":[{"name":"Shutter","type":"parsed","protocol":"NECext","address":"31C00000","command":"817E0000"}]}}}
