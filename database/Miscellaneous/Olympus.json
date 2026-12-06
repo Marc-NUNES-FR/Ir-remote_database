@@ -1,1 +1,0 @@
-{"device_type":"Miscellaneous","brand":"Olympus","remote_count":1,"code_count":1,"remotes":{"irdb:134_59":{"source":"irdb","file":"codes/Olympus/Unknown_RM-2/134,59.csv","code_count":1,"codes":[{"name":"CAPTURE","type":"parsed","protocol":"NEC","device":134,"subdevice":59,"function":1}],"category":"Unknown_RM-2"}}}

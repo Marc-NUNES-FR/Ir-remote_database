@@ -1,1 +1,0 @@
-{"device_type":"Miscellaneous","brand":"OSRAM","remote_count":1,"code_count":1,"remotes":{"irdb:1_0":{"source":"irdb","file":"codes/OSRAM/Unknown_OSRAM/1,0.csv","code_count":1,"codes":[{"name":"KEY_OK","type":"parsed","protocol":"F12","device":1,"subdevice":0,"function":66}],"category":"Unknown_OSRAM"}}}

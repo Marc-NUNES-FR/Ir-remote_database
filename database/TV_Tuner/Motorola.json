@@ -1,1 +1,0 @@
-{"device_type":"TV_Tuner","brand":"Motorola","remote_count":1,"code_count":1,"remotes":{"irdb:1_-1":{"source":"irdb","file":"codes/Motorola/DSS/1,-1.csv","code_count":1,"codes":[{"name":"INPUT","type":"parsed","protocol":"Sony12","device":1,"subdevice":-1,"function":37}]}}}
