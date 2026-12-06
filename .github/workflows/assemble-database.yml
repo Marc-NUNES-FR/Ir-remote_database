@@ -21,11 +21,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v5
 
-      - name: Clone source (Flipper-IRDB)
-        run: git clone --depth 1 https://github.com/Lucaslhm/Flipper-IRDB.git source-checkout
+      - name: Clone Flipper-IRDB
+        run: git clone --depth 1 https://github.com/Lucaslhm/Flipper-IRDB.git source-flipper-irdb
+
+      - name: Clone irdb
+        run: git clone --depth 1 https://github.com/probonopd/irdb.git source-irdb
 
       - name: Assemble database
-        run: python3 scripts/assemble.py --src source-checkout --out database
+        run: python3 scripts/assemble.py --src flipper-irdb=source-flipper-irdb --src irdb=source-irdb --out database
 
       - name: Commit updated database
         run: |

@@ -1,0 +1,1 @@
+{"device_type":"Miscellaneous","brand":"ADA","remote_count":1,"code_count":1,"remotes":{"irdb:27_-1":{"source":"irdb","file":"codes/ADA/Millennium/27,-1.csv","code_count":1,"codes":[{"name":"TEST","type":"parsed","protocol":"Panasonic_Old","device":27,"subdevice":-1,"function":16}],"category":"Millennium"}}}

@@ -1,0 +1,1 @@
+{"device_type":"Miscellaneous","brand":"Electrokinetics","remote_count":1,"code_count":1,"remotes":{"irdb:0_-1":{"source":"irdb","file":"codes/Electrokinetics/Plasma Lift/0,-1.csv","code_count":1,"codes":[{"name":"UP COMMAND","type":"parsed","protocol":"NEC1","device":0,"subdevice":-1,"function":4}],"category":"Plasma Lift"}}}
